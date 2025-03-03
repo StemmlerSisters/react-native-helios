@@ -150,6 +150,6 @@
     ]
   },
   "dependencies": {
-    "@ethersproject/providers": "^5.7.2"
+    "@ethersproject/providers": "^5.8.0"
   }
 }
